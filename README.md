@@ -1,0 +1,7 @@
+# VERTEX XITER
+
+```
+dont change credit
+POWERED BY : ERROREXE
+# CHANNEL : DISCORD/GG/VERTEX XITERS
+```

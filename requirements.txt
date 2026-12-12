@@ -1,0 +1,8 @@
+Flask==3.0.3
+requests
+aiohttp
+googleapis-common-protos
+pycryptodome
+protobuf
+Werkzeug==3.0.3
+gunicorn
